@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ToolifyHub - Multipurpose Tools</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">🌟 ToolifyHub 🌟</div>
+  <nav>
+    <ul>
+      <li><a href="#calculator">Calculator</a></li>
+      <li><a href="#bmi">BMI</a></li>
+      <li><a href="#age">Age</a></li>
+      <li><a href="#unit">Unit</a></li>
+      <li><a href="#currency">Currency</a></li>
+      <li><a href="#loan">Loan</a></li>
+      <li><a href="#text">Text</a></li>
+      <li><a href="#word">Word</a></li>
+      <li><a href="#dice">Dice/Coin</a></li>
+      <li><a href="#password">Password</a></li>
+      <li><a href="#quote">Quote</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="grid">
+
+    <!-- Calculator -->
+    <div class="card" id="calculator">
+      <h2>Calculator</h2>
+      <input type="text" id="calcInput" placeholder="Enter expression, e.g., 2+3*4">
+      <button onclick="calcResult()">Calculate</button>
+      <p id="calcOutput"></p>
+    </div>
+
+    <!-- Scientific Calculator -->
+    <div class="card" id="scicalc">
+      <h2>Scientific Calculator</h2>
+      <input type="text" id="sciInput" placeholder="sin(30), cos(45), 2^3">
+      <button onclick="sciCalc()">Calculate</button>
+      <p id="sciOutput"></p>
+    </div>
+
+    <!-- Age Calculator -->
+    <div class="card" id="age">
+      <h2>Age Calculator</h2>
+      <input type="date" id="dob">
+      <button onclick="calcAge()">Calculate Age</button>
+      <p id="ageOutput"></p>
+    </div>
+
+    <!-- BMI Calculator -->
+    <div class="card" id="bmi">
+      <h2>BMI Calculator</h2>
+      <input type="number" id="bmiWeight" placeholder="Weight (kg)">
+      <input type="number" id="bmiHeight" placeholder="Height (cm)">
+      <button onclick="calcBMI()">Calculate BMI</button>
+      <p id="bmiOutput"></p>
+    </div>
+
+    <!-- Unit Converter -->
+    <div class="card" id="unit">
+      <h2>Unit Converter</h2>
+      <input type="number" id="unitValue" placeholder="Enter value">
+      <select id="unitFrom">
+        <option value="cm">Centimeter</option>
+        <option value="m">Meter</option>
+        <option value="km">Kilometer</option>
+      </select>
+      <select id="unitTo">
+        <option value="cm">Centimeter</option>
+        <option value="m">Meter</option>
+        <option value="km">Kilometer</option>
+      </select>
+      <button onclick="convertUnit()">Convert</button>
+      <p id="unitOutput"></p>
+    </div>
+
+    <!-- Currency Converter -->
+    <div class="card" id="currency">
+      <h2>Currency Converter (USD/EUR/INR)</h2>
+      <input type="number" id="currencyValue" placeholder="Enter amount">
+      <select id="currencyFrom">
+        <option value="USD">USD</option>
+        <option value="EUR">EUR</option>
+        <option value="INR">INR</option>
+      </select>
+      <select id="currencyTo">
+        <option value="USD">USD</option>
+        <option value="EUR">EUR</option>
+        <option value="INR">INR</option>
+      </select>
+      <button onclick="convertCurrency()">Convert</button>
+      <p id="currencyOutput"></p>
+    </div>
+
+    <!-- Loan / Mortgage Calculator -->
+    <div class="card" id="loan">
+      <h2>Loan / Mortgage Calculator</h2>
+      <input type="number" id="loanAmount" placeholder="Loan Amount">
+      <input type="number" id="loanRate" placeholder="Interest Rate (%)">
+      <input type="number" id="loanYears" placeholder="Years">
+      <button onclick="calcLoan()">Calculate EMI</button>
+      <p id="loanOutput"></p>
+    </div>
+
+    <!-- Text Case Converter -->
+    <div class="card" id="text">
+      <h2>Text Case Converter</h2>
+      <textarea id="textInput" placeholder="Type text"></textarea>
+      <button onclick="convertText('upper')">UPPERCASE</button>
+      <button onclick="convertText('lower')">lowercase</button>
+      <button onclick="convertText('capitalize')">Capitalize</button>
+      <p id="textOutput"></p>
+    </div>
+
+    <!-- Word Counter -->
+    <div class="card" id="word">
+      <h2>Word Counter</h2>
+      <textarea id="wordInput" placeholder="Type text"></textarea>
+      <button onclick="countWords()">Count Words</button>
+      <p id="wordOutput"></p>
+    </div>
+
+    <!-- Dice Roller / Coin Toss -->
+    <div class="card" id="dice">
+      <h2>Dice Roller / Coin Toss</h2>
+      <button onclick="rollDice()">Roll Dice 🎲</button>
+      <button onclick="tossCoin()">Toss Coin 🪙</button>
+      <p id="diceOutput"></p>
+    </div>
+
+    <!-- Password Generator -->
+    <div class="card" id="password">
+      <h2>Password Generator</h2>
+      <input type="number" id="passLength" placeholder="Length (8-20)" min="4" max="50">
+      <button onclick="generatePassword()">Generate</button>
+      <p id="passOutput"></p>
+    </div>
+
+    <!-- Random Quote Generator -->
+    <div class="card" id="quote">
+      <h2>Random Quote</h2>
+      <button onclick="generateQuote()">Generate Quote</button>
+      <p id="quoteOutput"></p>
+    </div>
+
+  </section>
+</main>
+
+<footer>© 2025 ToolifyHub | All tools free to use | Glass UI design</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
